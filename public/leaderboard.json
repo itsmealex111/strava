@@ -1,18 +1,36 @@
 {
-  "updated_at": "2026-11-28",
-  "week_label": "Week 1 final + Week 2 latest + Week 3 updated + Week 4 updated (28 November 2026)",
+  "updated_at": "2026-11-29",
+  "week_label": "Week 1 final + Week 2 latest + Week 3 confirmed + Week 4 updated (29 November 2026)",
   "event_start": "2026-11-02",
   "event_end": "2026-11-30",
-  "aggregation_note": "Overall = Week 1 final + Week 2 latest + newly supplied Week 3 snapshot + newly supplied Week 4 snapshot (28 November 2026). Each weekly snapshot replaces the previous snapshot for that week. Naufal . is the former nickname of Naufal Bajammal; records under both names are consolidated as Naufal Bajammal. Aminah Arla's hidden activities remain assigned to Week 1 (11.34 km) and Week 2 (3.01 km); latest Week 3 and Week 4 snapshots replace previous weekly snapshots. Ahmad Zaki's additional 11.92 km remain assigned to Week 1. Muhamad Taufik Hikam's corrected historical mileage is Week 1 10.51 km and Week 2 3.02 km; activity count/pace/longest-run details were not supplied for these corrections. Elevation -- is treated as 0. Average pace is distance-weighted using available pace records; estimated total time is based on distance and average pace.",
+  "aggregation_note": "Overall = Week 1 final + Week 2 latest + Week 3 snapshot + newly supplied Week 4 snapshot (29 November 2026). Each weekly snapshot replaces the previous snapshot for that week. Naufal . is the former nickname of Naufal Bajammal; records under both names are consolidated as Naufal Bajammal. Aminah Arla's hidden activities remain assigned to Week 1 (11.34 km) and Week 2 (3.01 km). Ahmad Zaki's additional 11.92 km remain assigned to Week 1. Muhamad Taufik Hikam's corrected historical mileage is Week 1 10.51 km and Week 2 3.02 km. Elevation -- is treated as 0. Average pace is distance-weighted using available pace records; pace values are used as supplied in the weekly snapshots.",
   "participants": [
     {
       "name": "Dep Fr",
-      "distance_km": 294.9,
-      "activities": 47,
+      "distance_km": 311.9,
+      "activities": 49,
       "longest_km": 21.1,
-      "elevation_m": 469,
+      "elevation_m": 508,
       "gender": "male",
-      "avg_pace": "6:35"
+      "avg_pace": "6:37"
+    },
+    {
+      "name": "Leonarsa Friendly Hutapea",
+      "distance_km": 267.1,
+      "activities": 37,
+      "longest_km": 24.0,
+      "elevation_m": 239,
+      "gender": "male",
+      "avg_pace": "7:30"
+    },
+    {
+      "name": "Ilham Ubed",
+      "distance_km": 266.0,
+      "activities": 37,
+      "longest_km": 15.0,
+      "elevation_m": 351,
+      "gender": "male",
+      "avg_pace": "6:07"
     },
     {
       "name": "Viandra Diarsa",
@@ -24,22 +42,13 @@
       "avg_pace": "7:14"
     },
     {
-      "name": "Leonarsa Friendly Hutapea",
-      "distance_km": 243.1,
-      "activities": 36,
-      "longest_km": 15.3,
-      "elevation_m": 239,
+      "name": "zein nurrahman",
+      "distance_km": 145.1,
+      "activities": 27,
+      "longest_km": 21.3,
+      "elevation_m": 44,
       "gender": "male",
-      "avg_pace": "7:24"
-    },
-    {
-      "name": "Ilham Ubed",
-      "distance_km": 238.5,
-      "activities": 34,
-      "longest_km": 15.0,
-      "elevation_m": 316,
-      "gender": "male",
-      "avg_pace": "6:08"
+      "avg_pace": "6:54"
     },
     {
       "name": "Sigi Sitepu",
@@ -51,58 +60,49 @@
       "avg_pace": "5:34"
     },
     {
-      "name": "zein nurrahman",
-      "distance_km": 138.0,
-      "activities": 26,
-      "longest_km": 21.3,
-      "elevation_m": 37,
-      "gender": "male",
-      "avg_pace": "6:51"
-    },
-    {
       "name": "ahmad zaki",
-      "distance_km": 127.82,
-      "activities": 30,
+      "distance_km": 132.82,
+      "activities": 31,
       "longest_km": 10.2,
-      "elevation_m": 207,
+      "elevation_m": 218,
       "gender": "male",
-      "avg_pace": "7:23"
+      "avg_pace": "7:25"
     },
     {
       "name": "Hafizh R.",
-      "distance_km": 117.5,
-      "activities": 20,
-      "longest_km": 11.4,
-      "elevation_m": 27,
-      "gender": "male",
-      "avg_pace": "5:23"
-    },
-    {
-      "name": "Anggit D",
-      "distance_km": 107.2,
+      "distance_km": 124.6,
       "activities": 21,
-      "longest_km": 12.0,
-      "elevation_m": 128,
+      "longest_km": 11.4,
+      "elevation_m": 55,
       "gender": "male",
-      "avg_pace": "6:23"
+      "avg_pace": "5:25"
     },
     {
       "name": "Gema A. Putra",
-      "distance_km": 105.5,
-      "activities": 29,
+      "distance_km": 119.5,
+      "activities": 34,
       "longest_km": 10.2,
-      "elevation_m": 413,
+      "elevation_m": 435,
       "gender": "male",
-      "avg_pace": "7:13"
+      "avg_pace": "7:05"
     },
     {
       "name": "Ahmad Choirul Muna",
-      "distance_km": 104.1,
-      "activities": 19,
-      "longest_km": 12.2,
-      "elevation_m": 91,
+      "distance_km": 119.1,
+      "activities": 20,
+      "longest_km": 15.0,
+      "elevation_m": 101,
       "gender": "male",
-      "avg_pace": "6:28"
+      "avg_pace": "6:30"
+    },
+    {
+      "name": "Anggit D",
+      "distance_km": 117.2,
+      "activities": 22,
+      "longest_km": 12.0,
+      "elevation_m": 163,
+      "gender": "male",
+      "avg_pace": "6:22"
     },
     {
       "name": "Naufal Argy",
@@ -115,39 +115,48 @@
     },
     {
       "name": "Barran Maulana",
-      "distance_km": 86.5,
-      "activities": 14,
+      "distance_km": 96.5,
+      "activities": 15,
       "longest_km": 15.0,
-      "elevation_m": 197,
+      "elevation_m": 206,
       "gender": "male",
-      "avg_pace": "6:35"
-    },
-    {
-      "name": "Nadia Akilah",
-      "distance_km": 85.0,
-      "activities": 18,
-      "longest_km": 8.1,
-      "elevation_m": 81,
-      "gender": "female",
       "avg_pace": "6:42"
     },
     {
+      "name": "Nadia Akilah",
+      "distance_km": 93.0,
+      "activities": 19,
+      "longest_km": 8.1,
+      "elevation_m": 84,
+      "gender": "female",
+      "avg_pace": "6:43"
+    },
+    {
       "name": "Farhan Fadil",
-      "distance_km": 83.8,
-      "activities": 23,
+      "distance_km": 90.4,
+      "activities": 24,
       "longest_km": 6.8,
       "elevation_m": 15,
       "gender": "male",
-      "avg_pace": "8:56"
+      "avg_pace": "8:58"
     },
     {
       "name": "Christophorus Gerard Marvin",
-      "distance_km": 81.8,
-      "activities": 18,
+      "distance_km": 84.6,
+      "activities": 19,
       "longest_km": 10.1,
       "elevation_m": 142,
       "gender": "male",
-      "avg_pace": "7:13"
+      "avg_pace": "7:14"
+    },
+    {
+      "name": "Azka G",
+      "distance_km": 79.6,
+      "activities": 19,
+      "longest_km": 10.0,
+      "elevation_m": 53,
+      "gender": "female",
+      "avg_pace": "7:14"
     },
     {
       "name": "Yusuf Wibowo",
@@ -160,12 +169,48 @@
     },
     {
       "name": "Rizky Zaidan",
-      "distance_km": 71.0,
-      "activities": 20,
+      "distance_km": 75.8,
+      "activities": 21,
       "longest_km": 10.0,
-      "elevation_m": 587,
+      "elevation_m": 661,
       "gender": "male",
-      "avg_pace": "22:08"
+      "avg_pace": "21:07"
+    },
+    {
+      "name": "Dhio Novansyah",
+      "distance_km": 73.1,
+      "activities": 27,
+      "longest_km": 2.7,
+      "elevation_m": 104,
+      "gender": "male",
+      "avg_pace": "8:07"
+    },
+    {
+      "name": "Riska NA",
+      "distance_km": 70.6,
+      "activities": 18,
+      "longest_km": 11.0,
+      "elevation_m": 90,
+      "gender": "female",
+      "avg_pace": "6:54"
+    },
+    {
+      "name": "Nyoman Wiyana",
+      "distance_km": 69.1,
+      "activities": 20,
+      "longest_km": 10.2,
+      "elevation_m": 33,
+      "gender": "male",
+      "avg_pace": "6:49"
+    },
+    {
+      "name": "Andrean Dicky Octafilianus",
+      "distance_km": 68.8,
+      "activities": 16,
+      "longest_km": 11.5,
+      "elevation_m": 67,
+      "gender": "male",
+      "avg_pace": "6:33"
     },
     {
       "name": "Alif belajar lari",
@@ -177,24 +222,6 @@
       "avg_pace": "6:18"
     },
     {
-      "name": "Azka G",
-      "distance_km": 67.6,
-      "activities": 16,
-      "longest_km": 8.0,
-      "elevation_m": 53,
-      "gender": "female",
-      "avg_pace": "7:19"
-    },
-    {
-      "name": "Dhio Novansyah",
-      "distance_km": 67.6,
-      "activities": 25,
-      "longest_km": 2.7,
-      "elevation_m": 97,
-      "gender": "male",
-      "avg_pace": "8:09"
-    },
-    {
       "name": "Marvel Adam",
       "distance_km": 67.0,
       "activities": 16,
@@ -202,15 +229,6 @@
       "elevation_m": 136,
       "gender": "male",
       "avg_pace": "6:19"
-    },
-    {
-      "name": "Nyoman Wiyana",
-      "distance_km": 66.0,
-      "activities": 19,
-      "longest_km": 10.2,
-      "elevation_m": 33,
-      "gender": "male",
-      "avg_pace": "6:51"
     },
     {
       "name": "Savero Ananda",
@@ -229,24 +247,6 @@
       "elevation_m": 301,
       "gender": "male",
       "avg_pace": "7:47"
-    },
-    {
-      "name": "Riska NA",
-      "distance_km": 59.6,
-      "activities": 17,
-      "longest_km": 7.0,
-      "elevation_m": 78,
-      "gender": "female",
-      "avg_pace": "6:55"
-    },
-    {
-      "name": "Andrean Dicky Octafilianus",
-      "distance_km": 57.2,
-      "activities": 15,
-      "longest_km": 6.3,
-      "elevation_m": 27,
-      "gender": "male",
-      "avg_pace": "6:39"
     },
     {
       "name": "Rakha Lagi Cidera",
@@ -375,6 +375,15 @@
       "avg_pace": "8:03"
     },
     {
+      "name": "Muhammad Syairozy Syauqi",
+      "distance_km": 41.3,
+      "activities": 9,
+      "longest_km": 6.9,
+      "elevation_m": 21,
+      "gender": "male",
+      "avg_pace": "6:58"
+    },
+    {
       "name": "Luthfi Ridanta",
       "distance_km": 41.1,
       "activities": 10,
@@ -384,22 +393,13 @@
       "avg_pace": "6:31"
     },
     {
-      "name": "Jabalnur Jabalnur",
-      "distance_km": 40.7,
-      "activities": 10,
-      "longest_km": 6.4,
-      "elevation_m": 28,
-      "gender": "male",
-      "avg_pace": "7:12"
-    },
-    {
       "name": "Aizna S",
       "distance_km": 40.6,
-      "activities": 12,
+      "activities": 13,
       "longest_km": 7.0,
       "elevation_m": 340,
       "gender": "female",
-      "avg_pace": "10:08"
+      "avg_pace": "11:01"
     },
     {
       "name": "Azhar Rais",
@@ -436,6 +436,15 @@
       "elevation_m": 38,
       "gender": "male",
       "avg_pace": "8:37"
+    },
+    {
+      "name": "Gigi A",
+      "distance_km": 39.1,
+      "activities": 13,
+      "longest_km": 5.0,
+      "elevation_m": 78,
+      "gender": "male",
+      "avg_pace": "9:08"
     },
     {
       "name": "Hafis Ilham",
@@ -492,13 +501,13 @@
       "avg_pace": "6:45"
     },
     {
-      "name": "Muhammad Syairozy Syauqi",
-      "distance_km": 34.3,
-      "activities": 8,
-      "longest_km": 5.0,
-      "elevation_m": 7,
-      "gender": "male",
-      "avg_pace": "6:53"
+      "name": "rivanya noer",
+      "distance_km": 34.9,
+      "activities": 15,
+      "longest_km": 3.1,
+      "elevation_m": 3,
+      "gender": "female",
+      "avg_pace": "7:45"
     },
     {
       "name": "Abim .",
@@ -519,6 +528,15 @@
       "avg_pace": "7:58"
     },
     {
+      "name": "Jabalnur Jabalnur",
+      "distance_km": 32.5,
+      "activities": 8,
+      "longest_km": 6.4,
+      "elevation_m": 28,
+      "gender": "male",
+      "avg_pace": "7:21"
+    },
+    {
       "name": "Rifad H",
       "distance_km": 32.0,
       "activities": 10,
@@ -528,13 +546,13 @@
       "avg_pace": "8:15"
     },
     {
-      "name": "rivanya noer",
+      "name": "Anggito Satya",
       "distance_km": 31.7,
-      "activities": 14,
-      "longest_km": 3.1,
-      "elevation_m": 3,
-      "gender": "female",
-      "avg_pace": "7:34"
+      "activities": 9,
+      "longest_km": 10.0,
+      "elevation_m": 56,
+      "gender": "male",
+      "avg_pace": "8:34"
     },
     {
       "name": "Muhamad Rizky Prima",
@@ -544,15 +562,6 @@
       "elevation_m": 28,
       "gender": "male",
       "avg_pace": "6:36"
-    },
-    {
-      "name": "Anggito Satya",
-      "distance_km": 30.9,
-      "activities": 7,
-      "longest_km": 10.0,
-      "elevation_m": 56,
-      "gender": "male",
-      "avg_pace": "8:27"
     },
     {
       "name": "Kristian Leonardo Pandiangan",
@@ -600,13 +609,13 @@
       "avg_pace": "6:44"
     },
     {
-      "name": "Gigi A",
-      "distance_km": 29.4,
-      "activities": 11,
-      "longest_km": 5.0,
-      "elevation_m": 66,
+      "name": "Sandro S",
+      "distance_km": 29.1,
+      "activities": 7,
+      "longest_km": 4.2,
+      "elevation_m": 3,
       "gender": "male",
-      "avg_pace": "8:58"
+      "avg_pace": "5:41"
     },
     {
       "name": "wira ardi",
@@ -645,6 +654,15 @@
       "avg_pace": "6:35"
     },
     {
+      "name": "Gafirat Wira",
+      "distance_km": 25.5,
+      "activities": 9,
+      "longest_km": 4.0,
+      "elevation_m": 51,
+      "gender": "male",
+      "avg_pace": "6:18"
+    },
+    {
       "name": "Muhammad Riziq Muttaqin",
       "distance_km": 25.2,
       "activities": 5,
@@ -654,15 +672,6 @@
       "avg_pace": "6:27"
     },
     {
-      "name": "L ndro",
-      "distance_km": 25.0,
-      "activities": 6,
-      "longest_km": 4.2,
-      "elevation_m": 0,
-      "gender": "male",
-      "avg_pace": "5:37"
-    },
-    {
       "name": "Dafa Komarudin",
       "distance_km": 22.3,
       "activities": 6,
@@ -670,15 +679,6 @@
       "elevation_m": 0,
       "gender": "male",
       "avg_pace": "6:54"
-    },
-    {
-      "name": "Gafirat Wira",
-      "distance_km": 21.5,
-      "activities": 8,
-      "longest_km": 4.0,
-      "elevation_m": 38,
-      "gender": "male",
-      "avg_pace": "6:24"
     },
     {
       "name": "Cindy M",
@@ -753,13 +753,13 @@
       "avg_pace": "8:11"
     },
     {
-      "name": "Hudhud \\_",
-      "distance_km": 12.6,
-      "activities": 5,
+      "name": "Hudhud _",
+      "distance_km": 11.0,
+      "activities": 4,
       "longest_km": 3.0,
       "elevation_m": 8,
       "gender": "male",
-      "avg_pace": "6:19"
+      "avg_pace": "6:17"
     },
     {
       "name": "Havergal Samosir",
@@ -789,6 +789,15 @@
       "avg_pace": "8:30"
     },
     {
+      "name": "Ratnasari Murprayana",
+      "distance_km": 9.3,
+      "activities": 4,
+      "longest_km": 3.0,
+      "elevation_m": 2,
+      "gender": "female",
+      "avg_pace": "7:54"
+    },
+    {
       "name": "Dhavi Akhmad Syaiful",
       "distance_km": 8.6,
       "activities": 3,
@@ -805,6 +814,15 @@
       "elevation_m": 13,
       "gender": "female",
       "avg_pace": "7:29"
+    },
+    {
+      "name": "Jabalnur",
+      "distance_km": 8.2,
+      "activities": 2,
+      "longest_km": 5.2,
+      "elevation_m": 0,
+      "gender": "male",
+      "avg_pace": "6:37"
     },
     {
       "name": "Muhammad Zulfan Akbar",
@@ -841,15 +859,6 @@
       "elevation_m": 5,
       "gender": "male",
       "avg_pace": "6:18"
-    },
-    {
-      "name": "Ratnasari Murprayana",
-      "distance_km": 6.3,
-      "activities": 3,
-      "longest_km": 2.2,
-      "elevation_m": 2,
-      "gender": "female",
-      "avg_pace": "7:45"
     },
     {
       "name": "Arief Syaifudin",
@@ -1021,6 +1030,15 @@
       "elevation_m": 2,
       "gender": "male",
       "avg_pace": "6:58"
+    },
+    {
+      "name": "Hudhud \\_",
+      "distance_km": 1.6,
+      "activities": 1,
+      "longest_km": 1.6,
+      "elevation_m": 0,
+      "gender": "male",
+      "avg_pace": "6:30"
     },
     {
       "name": "Farhan Aly",

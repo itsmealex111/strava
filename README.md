@@ -1,9 +1,9 @@
 # Soedirman Strava Challenge Dashboard
 
-Data update: 28 November 2026 (latest supplied Week 3 and Week 4 snapshots).
+Data update: 29 November 2026 (latest supplied Week 3 and Week 4 snapshots).
 
 Data handling:
-- Week 3 and Week 4 snapshots replaced in full with the latest tables supplied on 28 November 2026.
+- Week 3 and Week 4 snapshots replaced in full with the latest tables supplied on 29 November 2026.
 - Naufal . is the former nickname of Naufal Bajammal; records are consolidated under Naufal Bajammal.
 - Aminah Arla hidden activities remain assigned to Week 1 (11.34 km) and Week 2 (3.01 km).
 - Ahmad Zaki additional 11.92 km remain assigned to Week 1.
