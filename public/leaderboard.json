@@ -3,8 +3,17 @@
   "week_label": "Week 1 final + Week 2 latest + Week 3 latest + Week 4 final + last-day activities (30 November 2026)",
   "event_start": "2026-11-02",
   "event_end": "2026-11-30",
-  "aggregation_note": "Overall = Week 1 final + Week 2 latest + Week 3 latest + corrected Week 4 final cumulative snapshot, plus separately supplied last-day activities for 30 November 2026. Each weekly snapshot replaces the previous snapshot for that week. Historical manual corrections and name normalization are retained.",
+  "aggregation_note": "Overall = Week 1 final + Week 2 latest + Week 3 latest + corrected Week 4 final cumulative snapshot, plus separately supplied last-day activities for 30 November 2026. Each weekly snapshot replaces the previous snapshot for that week. Historical manual corrections and name normalization are retained. Additional correction: Dep Fr had 13.22 km of previously private activity added to Week 1; all other participants and weekly snapshots remain unchanged.",
   "participants": [
+    {
+      "name": "Dep Fr",
+      "distance_km": 355.12,
+      "activities": 52,
+      "longest_km": 21.1,
+      "elevation_m": 554,
+      "gender": "male",
+      "avg_pace": "6:35"
+    },
     {
       "name": "Viandra Diarsa",
       "distance_km": 348.4,
@@ -13,15 +22,6 @@
       "elevation_m": 321,
       "gender": "male",
       "avg_pace": "7:15"
-    },
-    {
-      "name": "Dep Fr",
-      "distance_km": 341.9,
-      "activities": 52,
-      "longest_km": 21.1,
-      "elevation_m": 554,
-      "gender": "male",
-      "avg_pace": "6:35"
     },
     {
       "name": "Leonarsa Friendly Hutapea",

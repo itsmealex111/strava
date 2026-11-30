@@ -13,3 +13,6 @@ Data handling:
 - Dashboard banner retains the AMPM Official Sponsor design.
 
 Deploy: replace repository files with the contents of this ZIP, commit and push to main; Vercel deploys automatically.
+
+
+Update koreksi: Dep Fr ditambahkan 13,22 km pada Week 1 dari aktivitas yang sebelumnya private. Data peserta lain tetap.
